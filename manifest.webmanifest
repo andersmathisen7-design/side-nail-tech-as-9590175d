@@ -1,0 +1,25 @@
+{
+  "name": "Nail Tech AS",
+  "short_name": "Nail Tech AS",
+  "description": "Nail Tech AS jobber med negler og skjønnhetspleie i Oslo. Ring eller send oss en e-post for å avtale en time som passer deg.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8a2f55",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
